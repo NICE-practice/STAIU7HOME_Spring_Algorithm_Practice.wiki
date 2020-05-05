@@ -15,7 +15,7 @@
 + [XOgame_bag](XOgame_bag)
 
 ## STRgame
-+ [NUM63RSgame_doc](NUM63RSgame_doc)
++ [STRgame_doc](STRgamee_doc)
 
 + [STRgame_bag](STRgame_bag)
 
