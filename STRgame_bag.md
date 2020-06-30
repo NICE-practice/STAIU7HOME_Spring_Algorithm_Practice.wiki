@@ -9,6 +9,6 @@
 **Найденное решение ошибки:** Попросить помощи у разработчиков iu7games, так как на собственном ПК покрытие 100%.
 
 *Приложение*
-![](https://git.iu7.bmstu.ru/iu7-practice/iu7-bachelors-2023-practice-2020/iu7-bachelors-2023-practice-2020-iu7games/iu7-bachelors-2023-practice-2020-iu7games-nice/-/wikis/uploads/44faa92d63a48a801521e505526ffb90/%D0%90%D0%BD%D0%BD%D0%BE%D1%82%D0%B0%D1%86%D0%B8%D1%8F_2020-05-15_211357.png)
+
 
 
